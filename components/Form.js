@@ -24,12 +24,11 @@ export default function Form({ fields, button, onValid }) {
     <form noValidate onSubmit={submit}>
       {fields.map(([n,label,type="text"]) => {
         const props = { id:n, value:values[n] || "", "aria-invalid":!!errors[n], onChange:e => setValues({ ...values, [n]:e.target.value }) };
-        return 
-        <div className="mb-3" key={n}>
+        return <div className="mb-3" key={n}>
           <label htmlFor={n}>{label}</label>
           {type === "area" ? <textarea rows="4" {...props}/> : <input type={type} {...props}/>}
           {errors[n] && <span className="err">{errors[n]}</span>}
-        </div>;
+        </div>
       })}
       <button className="btn-lk w-100">{button}</button>
     </form>
