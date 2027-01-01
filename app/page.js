@@ -22,7 +22,7 @@ export default function Home() {
       <h2>Bestsellers</h2>
       <ProductGrid list={bestsellers}/>
     </section>
-    <section className="band text-center">
+    <section className="band delight-band text-center">
       <h2>Daylight, covered</h2>
       <p>SPF 50, the step worth keeping.</p>
       <Link href="/product/sunscreen" className="btn-lk light">Shop sunscreen</Link>
